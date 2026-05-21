@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lamma AI - AlNamoos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * { box-sizing: border-box; }
+        p { margin: 0; margin-bottom: 12px; }
+
+        body {
+            background-color: #f4ece1;
+            display: grid;
+            gap: 20px;
+            grid-template-columns: 1fr;
+            margin: 0;
+            min-height: 100vh;
+            padding: 20px 0;
+            place-items: center;
+        }
+
+        .slide-container {
+            align-items: center;
+            background-color: #fffaf5;
+            border-radius: 8px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            font-family: 'Lato', sans-serif;
+            height: 720px;
+            justify-content: center;
+            overflow: hidden;
+            padding: 50px 60px;
+            position: relative;
+            width: 1280px;
+            border: 12px solid #5d4037;
+        }
+
+        .slide-container::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: radial-gradient(circle at top right, rgba(0, 80, 136, 0.05), transparent),
+                        radial-gradient(circle at bottom left, rgba(196, 30, 58, 0.05), transparent);
+            z-index: 0;
+        }
+
+        .slide-container>* { position: relative; z-index: 1; }
+
+        .slide-container h1, .slide-container h2, .slide-container h3 {
+            color: #5d4037;
+            font-family: 'Playfair Display', serif;
+            margin: 0;
+        }
+
+        .slide-container p, .slide-container li, .slide-container .subtitle {
+            color: #455a64;
+            font-size: 19px;
+            line-height: 1.5;
+        }
+
+        .slide-container h1 { font-size: 72px; color: #005088; margin-top: 10px; }
+        .slide-container .slide-title { font-size: 42px; margin-bottom: 30px; border-bottom: 3px solid #c41e3a; padding-bottom: 8px; width: 100%; }
+        .slide-container h3 { font-size: 28px; color: #c41e3a; margin-bottom: 12px; }
+
+        .content-area { flex-grow: 1; width: 100%; display: flex; flex-direction: column; justify-content: center; }
+        .title-layout { text-align: center; }
+        .title-layout .subtitle { font-size: 24px; margin-top: 20px; color: #8d6e63; font-weight: 700; }
+        .team-info { margin-top: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; text-align: left; }
+        .quote-layout { text-align: center; max-width: 950px; margin: 0 auto; }
+        .quote-layout blockquote { font-size: 34px; font-family: 'Playfair Display', serif; line-height: 1.4; color: #005088; position: relative; font-style: italic; }
+        .two-column { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; width: 100%; align-items: center; }
+
+        .timeline-layout { display: flex; justify-content: space-between; position: relative; width: 100%; height: 280px; align-items: center; }
+        .timeline-line { position: absolute; top: 50%; left: 0; width: 100%; height: 4px; background: #d2b48c; z-index: 0; }
+        .timeline-item { width: 18%; position: relative; z-index: 1; text-align: center; }
+        .timeline-circle { width: 55px; height: 55px; background: #005088; border-radius: 50%; margin: 0 auto 15px; display: flex; align-items: center; justify-content: center; color: white; border: 4px solid #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.1); font-weight: 700; }
+        .timeline-item h3 { font-size: 20px; color: #5d4037; margin-bottom: 5px; }
+
+        .tiled-content { display: flex; gap: 20px; width: 100%; }
+        .tile { flex: 1; background: #fffaf5; padding: 25px; border-radius: 12px; border-top: 5px solid #005088; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .roadmap-tile { flex: 1; text-align: center; padding: 20px; background: #fffaf5; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+
+        .highlight-numbers-layout { display: flex; align-items: center; justify-content: center; gap: 50px; }
+        .number { font-size: 140px; font-weight: 700; color: #c41e3a; font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body>
+
+    <div class="slide-container" id="slide1">
+        <div class="title-layout">
+            <h1>LAMMA (لمة)</h1>
+            <div class="subtitle">AI Assistant: Family Bonding Made Easy</div>
+            <div class="team-info">
+                <div>
+                    <h3><i class="fa-solid fa-trophy"></i> Team AlNamoos</h3>
+                    <p><strong>School:</strong> Ajyal International School - Alfalah</p>
+                </div>
+                <div>
+                    <h3><i class="fa-solid fa-users"></i> Our Vision</h3>
+                    <p>Building the future of family connection using smart tech.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide2">
+        <h2 class="slide-title">The Problem</h2>
+        <div class="content-area">
+            <div class="quote-layout">
+                <blockquote style="font-size: 32px;">
+                    "Every weekend in the UAE, family group chats fall silent and plans are cancelled because grandparents want quiet cultural spots, teenagers want trendy locations, and parents simply get exhausted trying to coordinate."
+                </blockquote>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide3">
+        <h2 class="slide-title">Our Solution</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <div>
+                    <h3>Connecting Generations</h3>
+                    <p>Lamma is a smart AI assistant that takes the stress out of planning family days out. By using a quick quiz, it crafts a perfect weekend plan that keeps everyone—from grandparents to teenagers—happy.</p>
+                    <p style="color: #005088; font-weight: bold; margin-bottom: 8px;"><i class="fa-solid fa-shield-heart"></i> Conflict-Free Planning</p>
+                    <p style="color: #005088; font-weight: bold;"><i class="fa-solid fa-mosque"></i> Cultural & Trendy Harmony</p>
+                </div>
+                <div style="background: #eef5f9; padding: 40px; border-radius: 12px; text-align: center;">
+                    <i class="fa-solid fa-mobile-screen-button" style="font-size: 100px; color: #005088;"></i>
+                    <h4 style="margin-top: 15px; font-size: 24px; color: #5d4037;">Lamma Automated Framework</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide4">
+        <h2 class="slide-title">How It Works (Our Pipeline)</h2>
+        <div class="content-area">
+            <div class="timeline-layout">
+                <div class="timeline-line"></div>
+                <div class="timeline-item">
+                    <div class="timeline-circle">1</div>
+                    <h3>Form</h3>
+                    <p>Bilingual intake via Google Forms.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-circle">2</div>
+                    <h3>Sheet</h3>
+                    <p>Data captured instantly in our hub.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-circle">3</div>
+                    <h3>Script</h3>
+                    <p>Apps Script filters and sanitizes data.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-circle">4</div>
+                    <h3>Gemini</h3>
+                    <p>AI custom-builds the perfect itinerary.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-circle">5</div>
+                    <h3>Inbox</h3>
+                    <p>Polished plan delivered straight to email.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide5">
+        <h2 class="slide-title">Real Authenticity: Live Demonstration</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <div style="background: #f4ece1; padding: 40px; border-radius: 12px; text-align: center; border: 3px dashed #8d6e63;">
+                    <i class="fa-solid fa-bolt" style="font-size: 80px; color: #c41e3a;"></i>
+                    <h3 style="margin-top: 15px;">Live Execution</h3>
+                </div>
+                <div>
+                    <h3>"We're going to do this live."</h3>
+                    <p>Authenticity wins audiences. We are using a real family memory from a real relative to show how Lamma transforms family friction into a structured plan in under 10 seconds.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide6">
+        <h2 class="slide-title">Our Technical Journey & Resilience</h2>
+        <div class="content-area">
+            <div class="tiled-content">
+                <div class="tile">
+                    <h3 style="color: #005088;"><i class="fa-solid fa-server"></i> Building for Resilience</h3>
+                    <p>To manage high user volumes on stage, we implemented a custom backend "Lock Service" queue system. If multiple users click submit simultaneously, entries wait safely in line—ensuring 100% processing stability.</p>
+                </div>
+                <div class="tile">
+                    <h3 style="color: #005088;"><i class="fa-solid fa-volume-xmark"></i> Stopping the Noise</h3>
+                    <p>Early data proved that families don't want a long list of options to argue over again. They want one clear, beautifully balanced answer. Simplicity is what makes Lamma sophisticated.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide7">
+        <h2 class="slide-title">The Road Ahead (Future Enhancements)</h2>
+        <div class="content-area">
+            <div class="tiled-content">
+                <div class="roadmap-tile">
+                    <i class="fa-solid fa-calendar-days" style="font-size: 50px; color: #005088; margin-bottom: 15px;"></i>
+                    <h3>Linked Calendars</h3>
+                    <p>Integrating directly with Google & Apple Calendars to automatically map out free time blocks across all family members.</p>
+                </div>
+                <div class="roadmap-tile">
+                    <i class="fa-solid fa-layer-group" style="font-size: 50px; color: #c41e3a; margin-bottom: 15px;"></i>
+                    <h3>Lamma Mobile App</h3>
+                    <p>Transitioning from a web form to a native iOS/Android application featuring one-tap sharing and instant push notifications.</p>
+                </div>
+                <div class="roadmap-tile">
+                    <i class="fa-solid fa-map-location-dot" style="font-size: 50px; color: #5d4037; margin-bottom: 15px;"></i>
+                    <h3>Geographical Expansion</h3>
+                    <p>Broadening our venue database to capture hidden gems and entertainment spaces across all 7 Emirates and the wider GCC.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide8">
+        <h2 class="slide-title">National Alignment</h2>
+        <div class="content-area">
+            <div class="highlight-numbers-layout">
+                <div class="number">2026</div>
+                <div>
+                    <h3>Year of the Family Cohesion</h3>
+                    <p>By taking away the administrative stress of weekend coordination, Lamma directly supports the UAE’s national vision for cohesive, happy, multigenerational families. We use cutting-edge AI to protect our most valuable traditional heritage: quality time together.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide9">
+        <div class="title-layout">
+            <h1 style="color: #c41e3a;">Thank You</h1>
+            <p class="subtitle" style="font-size: 28px;">Bringing Generations Closer Together, One Weekend at a Time.</p>
+            <div style="margin-top: 60px;">
+                <p style="font-weight: bold; color: #5d4037; font-size: 22px;">Team AlNamoos | Lamma AI</p>
+                <p style="font-style: italic; color: #8d6e63;">Ajyal International School - Alfalah</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
